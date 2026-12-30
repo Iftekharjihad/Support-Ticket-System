@@ -1,0 +1,12 @@
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Frontend (planned)
+**/node_modules/
+**/.next/
+.env*.local
